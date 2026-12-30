@@ -1,0 +1,9 @@
+build/
+*.o
+*.asi
+*.dll
+*.exe
+*.log
+*.zip
+*.pkl
+__pycache__/
