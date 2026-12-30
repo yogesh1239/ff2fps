@@ -11,7 +11,7 @@ The mod fixes two separate things:
 
 ## Before and after
 
-Measured at the title screen, on an AMD card with OptiScaler.
+Measured on an AMD card with OptiScaler.
 
 **Judder**, with rendering slowed down on purpose and the game set to 120 fps:
 
