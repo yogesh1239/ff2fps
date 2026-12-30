@@ -39,12 +39,11 @@ The game rounds sizes up in steps, so you can get up to 2.5% more than you picke
 
 ## Installing
 
-There is no ready-made download yet, so you need to [build it](#building-from-source) first.
-
-1. You need something that loads `.asi` files. Use [OptiScaler](https://github.com/optiscaler/OptiScaler) with `LoadAsiPlugins=true` in `OptiScaler.ini`.
-2. Open the game folder. In Steam, right-click the game, then **Manage → Browse local files**.
-3. Copy `build/ff2fps.asi` and `src/ff2fps.ini` into the `plugins` folder there.
-4. Start the game.
+1. Install [OptiScaler](https://github.com/optiscaler/OptiScaler) and set `LoadAsiPlugins=true` in `OptiScaler.ini`. It loads the mod.
+2. Download **`ff2fps-1.0.zip`** from the [Releases](../../releases) page.
+3. Open the game folder. In Steam, right-click the game, then **Manage → Browse local files**.
+4. Copy **`ff2fps.asi`** and **`ff2fps.ini`** from the zip into the `plugins` folder there. Create the folder if it does not exist.
+5. Start the game.
 
 To check that it works, open `plugins/ff2fps.log`. It should say:
 
